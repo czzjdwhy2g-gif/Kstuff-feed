@@ -29,6 +29,17 @@
       "last_update": "2026-12-19",
       "url": "https://github.com/earthonion/garlic-savemgr/releases/latest/download/garlic-savemgr.elf",
       "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded"
-    }
+    },
+    {
+  "name": "CheatRunner",
+  "filename": "CheatRunner.elf",
+  "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+  "source": "https://github.com/notmaj0r/CheatRunner/releases",
+  "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+  "description": "Web-based game cheat trainer",
+  "last_update": "2026-11-03",
+  "version": "v0.18.1",
+  "category": "Games"
+}
   ]
 }
