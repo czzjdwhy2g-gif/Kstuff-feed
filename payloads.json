@@ -19,14 +19,16 @@
       "version": "v1.10",
       "last_update": "2026-12-17",
       "url": "https://github.com/ItsJokerZz/nexHEN/releases/latest/download/nexHEN-PS5.elf"
-    }
+    },
     {
-  "name": "Garlic Save Manager",
-  "description": "PS5 save backup and restore manager with web UI on port 8082",
-  "author": "Garlic",
-  "version": "1.0.0",
-  "url": "https://github.com/OWNER/REPO/releases/latest/download/garlic.elf",
-  "filename": "garlic.elf"
-}
+      "id": "garlic-savemgr",
+      "name": "Garlic SaveMgr",
+      "description": "PS5 save decrypt/encrypt/browse with embedded web UI on port 8082.",
+      "filename": "garlic-savemgr.elf",
+      "version": "v2.0.8",
+      "last_update": "2026-12-19",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/latest/download/garlic-savemgr.elf",
+      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded"
+    }
   ]
 }
