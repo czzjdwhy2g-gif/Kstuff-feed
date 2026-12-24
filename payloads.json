@@ -1,5 +1,5 @@
 {
-  "name": "ElKerninoStuff 14.23",
+  "name": "PS5 14.23 Payloads",
   "payloads": [
     {
       "id": "elkerninostuff-1423",
@@ -10,6 +10,15 @@
       "last_update": "2026-12-24",
       "url": "https://github.com/Fenix46/kstuff-ng-14.23/releases/latest/download/kstuff.elf",
       "checksum": "9f8a3524dfc21cb72f7b2c1dd4b07d94872edc60beaf09e67b1947b183954e2f"
+    },
+    {
+      "id": "nexhen-ps5",
+      "name": "nexHEN (PS5 - Latest)",
+      "description": "All-in-one homebrew enabler and toolbox (no 14.23-specific build yet; uses latest release).",
+      "filename": "nexHEN-PS5.elf",
+      "version": "v1.10",
+      "last_update": "2026-12-17",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/latest/download/nexHEN-PS5.elf"
     }
   ]
 }
