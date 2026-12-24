@@ -1,0 +1,15 @@
+{
+  "name": "ElKerninoStuff 14.23",
+  "payloads": [
+    {
+      "id": "elkerninostuff-1423",
+      "name": "ElKerninoStuff (14.23)",
+      "description": "kstuff-ng fork for PS5 14.20/14.22/14.23 (no-TF).",
+      "filename": "kstuff-14.23.elf",
+      "version": "v0.1.2",
+      "last_update": "2026-12-24",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.23/releases/latest/download/kstuff.elf",
+      "checksum": "9f8a3524dfc21cb72f7b2c1dd4b07d94872edc60beaf09e67b1947b183954e2f"
+    }
+  ]
+}
