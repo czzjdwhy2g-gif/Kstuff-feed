@@ -12,6 +12,17 @@
       "checksum": "9f8a3524dfc21cb72f7b2c1dd4b07d94872edc60beaf09e67b1947b183954e2f"
     },
     {
+  "name": "PS5Upload (Minion)",
+  "filename": "ps5upload.elf",
+  "url": "https://github.com/phantomptr/ps5upload/releases/latest/download/ps5upload.elf",
+  "source": "https://github.com/phantomptr/ps5upload/releases",
+  "source_direct": "https://github.com/phantomptr/ps5upload/releases/latest/download/ps5upload.elf",
+  "description": "PS5Upload helper payload with built-in Minion web UI (port 9180)",
+  "last_update": "2026-12-21",
+  "version": "latest",
+  "category": "Tools"
+},
+    {
       "id": "nexhen-ps5",
       "name": "nexHEN (PS5 - Latest)",
       "description": "All-in-one homebrew enabler and toolbox (no 14.23-specific build yet; uses latest release).",
