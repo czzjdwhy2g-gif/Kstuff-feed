@@ -21,6 +21,17 @@
       "url": "https://github.com/ItsJokerZz/nexHEN/releases/latest/download/nexHEN-PS5.elf"
     },
     {
+  "name": "kstuff-ng 14.xx (ElKerninoStuff)",
+  "filename": "kstuff.elf",
+  "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/latest/download/kstuff.elf",
+  "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
+  "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/latest/download/kstuff.elf",
+  "description": "PS5 14.00-14.42 kstuff-ng (ElKerninoStuff) for FPKG/FSELF support",
+  "last_update": "2026-12-25",
+  "version": "latest",
+  "category": "Kernel"
+},
+    {
       "id": "garlic-savemgr",
       "name": "Garlic SaveMgr",
       "description": "PS5 save decrypt/encrypt/browse with embedded web UI on port 8082.",
