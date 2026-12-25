@@ -22,6 +22,28 @@
   "version": "v13.1.56",
   "category": "Tools"
 },
+  {
+  "name": "nanoDNS",
+  "filename": "nanodns.elf",
+  "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+  "source": "https://github.com/drakmor/nanoDNS/releases",
+  "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+  "description": "Local DNS proxy to block Sony servers on PS5 1.00-14.42",
+  "last_update": "2026-12-25",
+  "version": "0.4a",
+  "category": "Network"
+},  
+    {
+  "name": "ftpsrv",
+  "filename": "ftpsrv-ps5.elf",
+  "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+  "source": "https://github.com/ps5-payload-dev/ftpsrv/releases",
+  "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+  "description": "FTP server for jailbroken PS5 (port 2121)",
+  "last_update": "2026-12-18",
+  "version": "v0.23",
+  "category": "Network"
+},
     {
       "id": "nexhen-ps5",
       "name": "nexHEN (PS5 - Latest)",
