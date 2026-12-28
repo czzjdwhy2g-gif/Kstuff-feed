@@ -16,7 +16,7 @@
   "description": "PS5 autoloader payload",
   "author": "eymenhuda",
   "version": "UPDATE_TO_TAG_VERSION",
-  "url": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/EXACT_FILENAME.elf"
+  "url": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/eymenhuda-elninoautoloader.elf"
 },
     {
   "name": "PS5Upload (Minion)",
