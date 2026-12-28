@@ -12,6 +12,13 @@
       "checksum": "9f8a3524dfc21cb72f7b2c1dd4b07d94872edc60beaf09e67b1947b183954e2f"
     },
     {
+  "name": "ElNino Autoloader",
+  "description": "PS5 autoloader payload",
+  "author": "eymenhuda",
+  "version": "UPDATE_TO_TAG_VERSION",
+  "url": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/EXACT_FILENAME.elf"
+},
+    {
   "name": "PS5Upload (Minion)",
   "filename": "ps5upload-13.1.56.elf",
   "url": "https://store.brewology.com/dl/31750/ps5upload-14.0.2.elf",
