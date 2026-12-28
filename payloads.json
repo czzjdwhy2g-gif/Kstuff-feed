@@ -11,24 +11,18 @@
       "url": "https://github.com/Fenix46/kstuff-ng-14.23/releases/latest/download/kstuff.elf",
       "checksum": "9f8a3524dfc21cb72f7b2c1dd4b07d94872edc60beaf09e67b1947b183954e2f"
     },
-    {
-  "name": "ElNino Autoloader",
-  "description": "PS5 autoloader payload",
-  "author": "eymenhuda",
-  "version": "UPDATE_TO_TAG_VERSION",
-  "url": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/eymenhuda-elninoautoloader.elf"
-},
-    {
-  "name": "PS5Upload (Minion)",
-  "filename": "ps5upload-13.1.56.elf",
-  "url": "https://store.brewology.com/dl/31750/ps5upload-14.0.2.elf",
-  "source": "https://github.com/phantomptr/ps5upload/releases",
-  "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
-  "description": "PS5Upload helper payload with built-in Minion web UI (port 9180)",
-  "last_update": "2026-12-22",
-  "version": "v13.1.56",
-  "category": "Tools"
-},
+      {
+      "id": "elnino-autoloader",
+      "name": "ElNino Autoloader",
+      "description": "PS5 autoloader payload",
+      "filename": "eymenhuda-elninoautoloader.elf",
+      "version": "latest",
+      "last_update": "2026-12-27",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/eymenhuda-elninoautoloader.elf",
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/eymenhuda-elninoautoloader.elf",
+      "category": "Tools"
+    }, 
   {
   "name": "nanoDNS",
   "filename": "nanodns.elf",
