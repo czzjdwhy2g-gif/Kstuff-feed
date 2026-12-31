@@ -119,17 +119,17 @@
       "source": "https://github.com/jamesst20/OpenLeonidaMenu"
     },
     {
-      "id": "overdrive",
-      "name": "Overdrive",
-      "filename": "Overdrive.exfat",
-      "url": "https://github.com/MyLuxy/overdrive/releases/latest/download/Overdrive.exfat",
-      "description": "PS5 homebrew download manager featuring a built-in browser, game catalog, background downloads, and Overdrive Link.",
-      "version": "v1.2.1",
-      "last_update": "2026-12-30",
-      "category": "Homebrew",
-      "author": "MyLuxy",
-      "source": "https://github.com/MyLuxy/overdrive",
-      "details_url": "https://github.com/MyLuxy/overdrive/releases/latest"
-    }
+  "id": "browserps5",
+  "name": "BrowserPS5 RN",
+  "filename": "BrowserPS5-1.0.0-rc17.zip",
+  "url": "https://github.com/ramalhoboss/BrowserPS5/releases/download/v1.0.0-rc17/BrowserPS5-1.0.0-rc17.zip",
+  "description": "Native WebKit browser for jailbroken PS5 with tabs, bookmarks, history, YouTube support, and DualSense controls.",
+  "version": "v1.0.0-rc17",
+  "last_update": "2026-12-31",
+  "category": "Tools",
+  "author": "ramalhoboss",
+  "source": "https://github.com/ramalhoboss/BrowserPS5",
+  "checksum": "7d27a7c7f1cc42d40697833a4040646cf9b43854dc214c649681a0283b08d04b"
+}
   ]
 }
