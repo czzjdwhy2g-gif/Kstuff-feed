@@ -121,15 +121,15 @@
     {
   "id": "browserps5",
   "name": "BrowserPS5 RN",
-  "filename": "BrowserPS5-1.0.0-rc17.zip",
-  "url": "https://github.com/ramalhoboss/BrowserPS5/releases/download/v1.0.0-rc17/BrowserPS5-1.0.0-rc17.zip",
-  "description": "Native WebKit browser for jailbroken PS5 with tabs, bookmarks, history, YouTube support, and DualSense controls.",
+  "filename": "BrowserPS5.elf",
+  "url": "https://github.com/ramalhoboss/BrowserPS5/releases/download/v1.0.0-rc17/BrowserPS5.elf",
+  "description": "Native PS5 WebKit browser with tabs, bookmarks, downloads, YouTube support, and DualSense controls. Installer payload.",
   "version": "v1.0.0-rc17",
   "last_update": "2026-12-31",
   "category": "Tools",
   "author": "ramalhoboss",
-  "source": "https://github.com/ramalhoboss/BrowserPS5",
-  "checksum": "7d27a7c7f1cc42d40697833a4040646cf9b43854dc214c649681a0283b08d04b"
+  "checksum": "61a5cb6848dcb3c145c22e24a1433b66801d7770b8331f00b25a2fea3f80a575",
+  "source": "https://github.com/ramalhoboss/BrowserPS5"
 }
   ]
 }
