@@ -130,6 +130,18 @@
   "author": "ramalhoboss",
   "checksum": "61a5cb6848dcb3c145c22e24a1433b66801d7770b8331f00b25a2fea3f80a575",
   "source": "https://github.com/ramalhoboss/BrowserPS5"
-}
+},
+   {
+  "id": "ps5-localsend",
+  "name": "PS5 LocalSend",
+  "filename": "ps5localsend_v1.2.1.elf",
+  "url": "https://store.brewology.com/dl/15682/ps5localsend_v1.2.1.elf",
+  "description": "Wireless file receiver for PS5. Transfer files and folders directly from your phone to PS5 internal storage over local Wi-Fi. Supports ShadowMountPlus image installation.",
+  "version": "v1.2.1",
+  "last_update": "2026-09-24",
+  "category": "Tools",
+  "author": "BRGZ3",
+  "source": "https://github.com/BRGZ3/PS5-localsend"
+} 
   ]
 }
